@@ -1,0 +1,3 @@
+tuple is immutable object.
+ its is a data types of python used in data structures in python.
+tuple are defined by () bracket
