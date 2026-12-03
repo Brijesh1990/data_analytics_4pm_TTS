@@ -1,0 +1,23 @@
+[
+    {
+        "id": "1001",
+        "name": "brijesh",
+        "age": "35",
+        "dep": "IT",
+        "course": "DS"
+    },
+    {
+        "id": "1003",
+        "name": "kalpit",
+        "age": "24",
+        "dep": "CSE",
+        "course": "DA"
+    },
+    {
+        "id": "1005",
+        "name": "dharini",
+        "age": "24",
+        "dep": "IT",
+        "course": "Computer science"
+    }
+]
