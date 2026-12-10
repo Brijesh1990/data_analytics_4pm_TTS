@@ -5,6 +5,8 @@
 # set in stored data in unordered index 
 # set is used to stored data {} but can not in key:value paired 
 # set also will be create via its constructor set({})
+# set dont hav an positions to stored data 
+# set is in unordered 
 
 
 # examples 
@@ -41,7 +43,8 @@
 # print(age)
 # print(type(dep))
 
-# slicing of set 
+# slicing of set  : can not support slicing 
+
 # emp={"rajesh","puneet","dhruv","kalpit","bhavika"}
 # print(emp)
 # print("=============slice the bhavika=================")
