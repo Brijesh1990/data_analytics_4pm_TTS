@@ -1,36 +1,36 @@
-# A class is a group of member and its member function i.e called class
-# A class is a blueprint of any object i.e called class
+# A class is a blue print of an object 
 # A class is nothing whenever we can not create its object 
+# A class is group of member and its member function i.e called class 
 
-# syntax
+# syntax 
+
 # class className:
-    # class body
-    # member function  
-# call object 
+#     member function:
+#         statements 
+# create an object 
+# call member function 
 
+
+# simple examples of class
 # class A:
-#     def __init__(self,name):
-#         self.name=name
-# #create an object of class
-# obj=A("brijesh")
-# print(obj.name)
+#     def display(name,age):
+#         res=f"My firstName is :{name} \n My age is : {age}"
+#         print(res)
+# # call an object 
+# obj=A()
+# A.display("Brijesh",35)
 
-class A:
-    def __init__(self,name, address, mobile, department):
+
+
+# simple examples of class with constructor 
+
+class ABC:
+    def __init__(self,name,age):
         self.name=name
-        self.address=address 
-        self.mobile=mobile 
-        self.department=department 
-                        
-#create an object of class
-obj=A("brijesh","150 feet ring road rajkot","9998003879","IT")
-print("Your name is :",obj.name)
-print("Your address is :",obj.address)
-print("Your Mobile is :",obj.mobile)
-print("Your Department is :",obj.department)
-
- 
+        self.age=age
         
-    
-    
- 
+# create an object 
+obj=ABC("kalpit",22)
+print("My name is :",obj.name)
+print("I am  :",obj.age,"Years of Old")
+        

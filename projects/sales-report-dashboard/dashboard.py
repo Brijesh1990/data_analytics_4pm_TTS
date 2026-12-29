@@ -12,5 +12,5 @@ st.title("Sales Summary App 🚀👤✔")
 st.write("Calculate 100% accurate result ✔")
 st.metric(
     label="Total Revenue ₹",
-    value=f"₹{final_revenue}"
+    value=f"₹{final_revenue}"   
 )
